@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="flex-1 max-w-lg">
             <div className="flex items-center gap-4 mb-[48px]">
               <Image
-                src="/images/footerlogo.svg"
+                src="/images/global/footerlogo.svg"
                 alt="AVLNYASQ Secondary Logo"
                 width={83}
                 height={68}

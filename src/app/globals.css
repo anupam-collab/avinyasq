@@ -98,4 +98,22 @@
   .gradient-btn:hover {
     background: linear-gradient(to right, #01719E, #01405C);
   }
+
+  /* Footer Typography Configurations */
+  .footer-logo-text {
+    @apply font-tomorrow font-medium text-[24px] md:text-[32px] text-white leading-tight;
+  }
+  
+  .footer-desc {
+    @apply font-sans font-normal text-[16px] md:text-[18px] leading-[28px] md:leading-[33px] text-[#E8F1F6];
+  }
+  
+  .footer-heading {
+    @apply font-tomorrow font-medium text-[16px] md:text-[18px] leading-[26px] md:leading-[28px] text-white;
+  }
+  
+  .footer-link {
+    @apply font-sans font-medium text-[14px] md:text-[16px] leading-[26px] md:leading-[30px] text-[#E8F1F6] hover:text-white transition-colors;
+  }
 }
+

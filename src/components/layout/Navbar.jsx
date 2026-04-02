@@ -22,7 +22,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
-            src="/logo.svg"
+            src="/images/logo.svg"
             alt="Avinyasq Logo"
             width={120}
             height={40}

@@ -51,22 +51,34 @@ export default function QuantumMigrationServices() {
   };
 
   return (
-    <section className="relative w-full py-20 bg-white overflow-hidden">
+    <section className="relative w-full py-12 md:py-16 lg:py-20 bg-white overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
         {/* Header Section */}
-        <div className="flex flex-col lg:flex-row items-start justify-between gap-10 mb-16 lg:mb-24">
+        <div className="flex flex-col lg:flex-row items-start justify-between gap-6 md:gap-10 mb-10 md:mb-16 ">
           <div className="flex-1">
-            <h2 className="section-title !text-[32px] md:!text-[48px] leading-tight">
-              QUANTUM MIGRATION<br />SERVICES
+            <h2 className="section-title mb-2">
+              QUANTUM MIGRATION
             </h2>
-            <div className="mt-4">
+            <div className="mb-4">
+              <Image
+                src="/images/global/underline-normal.png"
+                alt="Underline element"
+                width={600}
+                height={12}
+                className="w-[280px] md:w-[550px] h-auto object-contain"
+              />
+            </div>
+            <h2 className="section-title">
+              SERVICES
+            </h2>
+            <div className="mt-2">
               <Image
                 src="/images/global/underline.png"
                 alt="Underline element"
-                width={360}
+                width={550}
                 height={12}
-                className="w-[280px] md:w-[350px] h-auto object-contain"
+                className="w-[120px] md:w-[250px] h-auto object-contain"
               />
             </div>
           </div>
@@ -87,7 +99,7 @@ export default function QuantumMigrationServices() {
         <div
           ref={scrollContainerRef}
           onScroll={handleScroll}
-          className="flex flex-nowrap gap-10 overflow-x-auto py-20 scroll-smooth [&::-webkit-scrollbar]:hidden"
+          className="flex flex-nowrap gap-10 overflow-x-auto md:py-20 py-10 scroll-smooth [&::-webkit-scrollbar]:hidden"
           style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
           {migrationServices.map((service) => {
@@ -96,7 +108,7 @@ export default function QuantumMigrationServices() {
             return (
               <div
                 key={service.id}
-                className="flex-none w-[320px] md:w-[414px] group cursor-pointer"
+                className="flex-none w-[280px] md:w-[340px] lg:w-[414px] group cursor-pointer"
                 onMouseEnter={() => setHoveredId(service.id)}
                 onMouseLeave={() => setHoveredId(null)}
               >
@@ -116,12 +128,12 @@ export default function QuantumMigrationServices() {
                 </div>
 
                 {/* Card Label */}
-                <div className="mt-8 flex items-center gap-4">
-                  <span className="font-tomorrow font-medium text-[20px] text-[#343434] opacity-80 shrink-0">
+                <div className="mt-8 flex items-center gap-[8px]">
+                  <span className="qm-card-number shrink-0">
                     {service.id}
                   </span>
-                  <div className="w-8 h-[1px] bg-[#343434] opacity-40 shrink-0"></div>
-                  <h3 className="font-tomorrow font-medium text-[25px] leading-[35px] text-[#343434]">
+                  <div className="w-8 h-[1px] bg-[#000000] opacity-100 shrink-0"></div>
+                  <h3 className="qm-card-title">
                     {service.title}
                   </h3>
                 </div>

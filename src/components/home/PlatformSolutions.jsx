@@ -82,7 +82,7 @@ export default function PlatformSolutions() {
   };
 
   return (
-    <section className="relative w-full overflow-hidden py-20">
+    <section className="relative w-full overflow-hidden py-12 md:py-16 lg:py-20">
       {/* Background Image Wrapper */}
       <div className="absolute inset-0 -z-10 bg-white">
         <Image
@@ -95,23 +95,22 @@ export default function PlatformSolutions() {
 
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         {/* Header Segment */}
-        <div className="flex flex-col lg:flex-row items-start  justify-between gap-10 mb-16 lg:mb-24">
+        <div className="flex flex-col lg:flex-row items-start justify-between gap-6 md:gap-10 mb-10 md:mb-16 lg:mb-24">
           <div className="flex-1 w-full lg:max-w-2xl">
             <h2 className="section-title md:whitespace-nowrap">PLATFORM & SOLUTIONS</h2>
             
-            {/* Underline Image */}
-            <div className="mt-4">
+            <div className="mt-3 md:mt-4">
               <Image 
                 src="/images/global/underline.png" 
                 alt="Underline element" 
                 width={500} 
                 height={10} 
-                className="w-[280px] md:w-[500px] h-auto object-contain"
+                className="w-[300px] md:w-[400px] lg:w-[500px] h-auto object-contain"
               />
             </div>
           </div>
           
-          <div className="flex-none lg:w-[420px] flex flex-col gap-8">
+          <div className="flex-none lg:w-[420px] flex flex-col gap-5 md:gap-8">
             <p className="section-subtitle">
               A unified platform that helps you assess, plan, and transition to quantum-safe systems with clarity and control.
             </p>
@@ -129,7 +128,7 @@ export default function PlatformSolutions() {
           <div 
             ref={scrollContainerRef}
             onScroll={handleScroll}
-            className="flex flex-nowrap items-center lg:items-start lg:gap-6 gap-4 min-h-[760px] pt-12 overflow-x-auto w-full pb-10 scroll-smooth [&::-webkit-scrollbar]:hidden"
+            className="flex flex-nowrap items-center lg:items-start lg:gap-6 gap-4 min-h-[560px] md:min-h-[660px] lg:min-h-[760px] pt-0 md:pt-12 overflow-x-auto w-full pb-10 scroll-smooth [&::-webkit-scrollbar]:hidden"
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
           {solutions.map((item) => {
@@ -138,8 +137,8 @@ export default function PlatformSolutions() {
             return (
               <div 
                 key={item.id}
-                className={`relative transition-all duration-500 ease-in-out shrink-0 h-[520px] flex justify-center ${
-                  isHovered ? "w-[440px] z-30" : "w-[260px] z-10"
+                className={`relative transition-all duration-500 ease-in-out shrink-0 h-[420px] md:h-[520px] flex justify-center ${
+                  isHovered ? "w-[360px] md:w-[440px] z-30" : "w-[220px] md:w-[260px] z-10"
                 }`}
                 onMouseEnter={() => setHoveredId(item.id)}
                 onMouseLeave={() => setHoveredId(null)}

@@ -5,12 +5,12 @@ export default function Footer() {
   return (
     <footer className="w-full bg-gradient-to-r from-[#01719E] to-[#01405C] pt-16 pb-8">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-        {/* Main Footer Layout Segment */}
-        <div className="flex flex-col xl:flex-row justify-between items-start gap-12 xl:gap-12 mb-16">
-          
+        {/* Main Footer Layout Segment — Row from lg breakpoint onwards */}
+        <div className="flex flex-col lg:flex-row justify-between items-start gap-12 mb-16">
+
           {/* Logo & Description */}
-          <div className="flex-1 max-w-lg">
-            <div className="flex items-center gap-4 mb-[48px]">
+          <div className="flex-1 lg:max-w-[380px] xl:max-w-lg">
+            <div className="flex items-center gap-4 mb-8 lg:mb-[48px]">
               <Image
                 src="/images/global/footerlogo.svg"
                 alt="AVLNYASQ Secondary Logo"
@@ -20,13 +20,13 @@ export default function Footer() {
               />
               <span className="footer-logo-text">AVLNYASQ</span>
             </div>
-            <p className="footer-desc pr-4">
+            <p className="footer-desc lg:pr-4">
               Simplifying the transition to quantum-safe security with innovative solutions for assessing, migrating, and securing cryptographic
             </p>
           </div>
-          
+
           {/* Links Set */}
-          <div className="flex flex-wrap gap-12 sm:gap-24">
+          <div className="flex flex-wrap gap-12 sm:gap-20 xl:gap-24">
             <div className="flex flex-col gap-4">
               <h4 className="footer-heading mb-1">Quick Links</h4>
               <Link href="/" className="footer-link">Products & Solutions</Link>
@@ -42,12 +42,12 @@ export default function Footer() {
           </div>
 
           {/* Form Widget */}
-          <div className="w-full max-w-[320px]">
+          <div className="w-full lg:max-w-[280px] xl:max-w-[320px]">
             <div className="bg-white/10 border border-white/20 rounded-[16px] px-[23px] py-[18px] backdrop-blur-md">
               <h4 className="footer-heading mb-[21px]">Reach Us</h4>
               <div className="relative mb-[21px]">
-                <input 
-                  type="email" 
+                <input
+                  type="email"
                   placeholder="Email address"
                   className="w-full bg-transparent border border-white/40 rounded-lg py-3 px-4 text-white placeholder:text-white/60 focus:outline-none focus:border-white text-[14px]"
                 />

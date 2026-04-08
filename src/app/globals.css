@@ -63,7 +63,7 @@
   }
 
   h1, .h1 {
-    @apply text-[26px] md:text-[48px] lg:text-[64px] font-semibold leading-tight;
+    @apply text-[24px] md:text-[48px] lg:text-[64px] font-semibold leading-tight;
   }
 
   /* Specific nav-link requirements requested */
@@ -122,11 +122,15 @@
 
   /* Global Section & Card Typography */
   .section-title {
-    @apply font-tomorrow font-medium text-[32px] md:text-[48px] text-[#000000] uppercase tracking-wide;
+    @apply font-tomorrow font-medium text-[24px] md:text-[36px] lg:text-[48px] text-[#000000]  tracking-wide leading-tight;
   }
   
   .section-subtitle {
-    @apply font-sans font-normal text-[16px] md:text-[20px] leading-[28px] md:leading-[37px] text-[#343434] tracking-normal;
+    @apply font-sans font-normal text-[15px] md:text-[18px] lg:text-[20px] leading-[26px] md:leading-[32px] lg:leading-[37px] text-[#343434] tracking-normal;
+  }
+
+  .section-body {
+    @apply font-sans font-normal text-[15px] md:text-[18px] lg:text-[20px] leading-[26px] md:leading-[32px] lg:leading-[37px] text-[#343434];
   }
   
   .card-title {
@@ -149,5 +153,63 @@
   .solution-card-title {
     @apply font-tomorrow font-medium text-[18px] leading-[35px] text-[#343434];
   }
-}
 
+  /* Quantum Migration Service Card Typography */
+  .qm-card-number {
+    @apply font-tomorrow font-medium text-[18px] text-[#343434] opacity-80;
+  }
+
+  .qm-card-title {
+    @apply font-tomorrow font-medium text-[20px]  leading-[30px] md:leading-[35px] text-[#343434];
+  }
+
+  .service-card-desc {
+    @apply font-sans font-normal text-[14px] leading-[28px] text-[#737373];
+  }
+
+  /* Image Overlay Typography */
+  .overlay-desc {
+    @apply font-sans font-normal text-[14px] leading-[28px] text-white/85;
+  }
+
+  /* Contact Page Typography */
+  .contact-heading {
+    @apply font-tomorrow font-medium text-[32px] leading-[1.25] text-[#000000];
+  }
+
+  .contact-body {
+    @apply font-sans font-normal text-[20px] leading-[33px] text-[#343434];
+  }
+
+  .contact-card-label {
+    @apply font-sans font-medium text-[14px] text-[#000000];
+  }
+
+  .contact-card-value {
+    @apply font-sans font-light text-[12px] md:text-[14px] text-[#000000];
+  }
+
+  .contact-input {
+    @apply font-sans font-light text-[18px] text-[#989898];
+  }
+
+  .contact-input::placeholder {
+    font-family: var(--font-sans);
+    font-weight: 300;
+    font-size: 18px;
+    color: #989898;
+  }
+
+  /* About Page Typography */
+  .about-card-title {
+    @apply font-tomorrow font-medium text-[18px] leading-[36px] text-[#17465F];
+  }
+
+  .about-card-desc {
+    @apply font-sans font-normal text-[18px] leading-[36px] text-[#005E87];
+  }
+
+  .about-card-desc-sm {
+    @apply font-sans font-normal text-[14px] leading-[30px] ;
+  }
+}

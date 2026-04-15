@@ -10,7 +10,7 @@ export default function Footer() {
 
           {/* Logo & Description */}
           <div className="flex-1 lg:max-w-[380px] xl:max-w-lg">
-            <div className="flex items-center gap-4 mb-8 lg:mb-[48px]">
+            <div className="flex items-center gap-[25px] mb-8 lg:mb-[40px]">
               <Image
                 src="/images/global/footerlogo.svg"
                 alt="AVLNYASQ Secondary Logo"
@@ -18,9 +18,9 @@ export default function Footer() {
                 height={68}
                 className="w-[83px] h-auto"
               />
-              <span className="footer-logo-text">AVLNYASQ</span>
+              <span className="footer-logo-text">AVINYASQ</span>
             </div>
-            <p className="footer-desc lg:pr-4">
+            <p className="footer-desc pr-3 md:pr-15 max-[1100px]:pr-2">
               Simplifying the transition to quantum-safe security with innovative solutions for assessing, migrating, and securing cryptographic
             </p>
           </div>

@@ -12,7 +12,7 @@ export default function Services() {
             {/* Background Image */}
             <div className="absolute inset-0 z-0">
               <Image
-                src="/images/banner/contactbanner.webp"
+                src="/images/banner/services.webp"
                 alt="Background Mesh"
                 fill
                 className="object-cover object-right opacity-80"

@@ -3,19 +3,19 @@ import Image from "next/image";
 const visionCards = [
   {
     id: "quantum-ready",
-    icon: "/images/global/qri.svg",
+    icon: "/images/global/world.svg",
     title: "Quantum-Ready World",
     desc: "Prepare organizations for the shift to quantum computing with secure, adaptable, and future-proof systems.",
   },
   {
     id: "trusted-security",
-    icon: "/images/global/safe.svg",
+    icon: "/images/global/trust.svg",
     title: "Trusted Digital Security",
     desc: "Ensure long-term protection of data and systems through robust, quantum-safe cryptographic standards.",
   },
   {
     id: "responsible-innovation",
-    icon: "/images/global/certificate.svg",
+    icon: "/images/global/innovation.svg",
     title: "Responsible Innovation",
     desc: "Advance quantum technologies with a focus on security, sustainability, and real-world impact.",
   },

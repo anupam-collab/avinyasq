@@ -32,7 +32,7 @@ export default function ProductAndSolution() {
 A unified platform to assess, secure, and transition your cryptographic systems for the post-quantum era.                      </p>
         
                       <Button
-                        href="/"
+                        href="/contact-us"
                         variant="secondary"
                         className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8"
                       >

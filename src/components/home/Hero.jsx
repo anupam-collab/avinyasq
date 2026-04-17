@@ -22,7 +22,7 @@ export default function Hero() {
           <p className="font-sans text-[14px] md:text-[16px] lg:text-[18px] leading-[26px] md:leading-[30px] text-[#343434] mb-6 md:mb-8 max-w-xl mx-auto">
             Secure your encryption systems before <br className="hidden md:block"/> quantum threats become reality.
           </p>
-          <Button href="/contact" className="gap-2">
+          <Button href="/contact-us" className="gap-2">
             Contact Us <span className="text-lg leading-none">&rarr;</span>
           </Button>
         </div>
@@ -49,7 +49,7 @@ export default function Hero() {
                 Pre-built solutions to transition your systems into quantum-safe architecture.
               </p>
               <a 
-                href="/solutions" 
+                href="/product-solutions" 
                 className="font-sans font-semibold text-[12px] md:text-[14px] text-[#0B1627] hover:text-[#01719E] transition-colors inline-flex items-center gap-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#0B1627] hover:after:bg-[#01719E]"
               >
                 Explore Solutions &rarr;

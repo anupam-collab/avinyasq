@@ -115,7 +115,7 @@ export default function PlatformSolutions() {
               A unified platform that helps you assess, plan, and transition to quantum-safe systems with clarity and control.
             </p>
             <div>
-              <Button href="/solutions" variant="secondary" className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8">
+              <Button href="/product-solutions" variant="secondary" className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8">
                 EXPLORE MORE
               </Button>
             </div>
@@ -128,7 +128,7 @@ export default function PlatformSolutions() {
           <div 
             ref={scrollContainerRef}
             onScroll={handleScroll}
-            className="flex flex-nowrap items-center lg:items-start lg:gap-6 gap-4 min-h-[560px] md:min-h-[660px] lg:min-h-[760px] pt-0 md:pt-12 overflow-x-auto w-full pb-10 scroll-smooth [&::-webkit-scrollbar]:hidden"
+            className="flex flex-nowrap items-center lg:items-start lg:gap-6 gap-4 min-h-[560px] md:min-h-[660px] lg:min-h-[760px] pt-0 md:pt-12 overflow-x-auto w-full pb-0 md:pb-10 scroll-smooth [&::-webkit-scrollbar]:hidden"
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
           {solutions.map((item) => {
@@ -140,7 +140,18 @@ export default function PlatformSolutions() {
                 className={`relative transition-all duration-500 ease-in-out shrink-0 h-[420px] md:h-[520px] flex justify-center ${
                   isHovered ? "w-[360px] md:w-[440px] z-30" : "w-[220px] md:w-[260px] z-10"
                 }`}
-                onMouseEnter={() => setHoveredId(item.id)}
+                onMouseEnter={(e) => {
+                  setHoveredId(item.id);
+                  // Ensure the expanded card is visible by scrolling it into view
+                  const target = e.currentTarget;
+                  setTimeout(() => {
+                    target.scrollIntoView({
+                      behavior: "smooth",
+                      block: "nearest",
+                      inline: "center",
+                    });
+                  }, 500);
+                }}
                 onMouseLeave={() => setHoveredId(null)}
               >
                 <div 

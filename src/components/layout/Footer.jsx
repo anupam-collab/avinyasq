@@ -29,15 +29,15 @@ export default function Footer() {
           <div className="flex flex-wrap gap-12 sm:gap-20 xl:gap-24">
             <div className="flex flex-col gap-4">
               <h4 className="footer-heading mb-1">Quick Links</h4>
-              <Link href="/" className="footer-link">Products & Solutions</Link>
-              <Link href="/" className="footer-link">Services</Link>
-              <Link href="/" className="footer-link">Collaboration</Link>
+              <Link href="/product-solutions" className="footer-link">Products & Solutions</Link>
+              <Link href="/services" className="footer-link">Services</Link>
+              <Link href="/contact-us" className="footer-link">Collaboration</Link>
             </div>
             <div className="flex flex-col gap-4">
               <h4 className="footer-heading mb-1">Company</h4>
-              <Link href="/" className="footer-link">About Us</Link>
-              <Link href="/" className="footer-link">Careers</Link>
-              <Link href="/" className="footer-link">Contact</Link>
+              <Link href="/about-us" className="footer-link">About Us</Link>
+              <Link href="/contact-us" className="footer-link">Careers</Link>
+              <Link href="/contact-us" className="footer-link">Contact</Link>
             </div>
           </div>
 

@@ -72,18 +72,17 @@ export default function BlogArchive() {
                             <div className="relative z-10 max-w-[650px]">
                               <div className="mb-10">
                                 <h2 className="section-title leading-tight">
-                                  Products & Solutions
+                                  Blogs
                                 </h2>
                              
                               </div>
                 
-                              <p className="section-body mb-10 mt-10 pr-0 md:pr-12">
-        A unified platform to assess, secure, and transition your cryptographic systems for the post-quantum era.                      </p>
-                
+                              <p className="section-body mb-10 mt-10 pr-0 md:pr-20">
+Insights and articles on the latest achievements in quantum safe technilogies.</p>                
                               <Button
                                 href="/"
                                 variant="secondary"
-                                className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8"
+                                className=" text-[12px] uppercase tracking-widest px-8"
                               >
                                 READ NOW
                               </Button>

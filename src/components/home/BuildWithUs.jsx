@@ -40,7 +40,7 @@ export default function BuildWithUs() {
               Join a team shaping the future of quantum-safe security through innovation, research, and real-world impact.
             </p>
 
-         <Button href="/services" variant="secondary" className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8">
+         <Button href="/contact-us" variant="secondary" className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8">
                        Contact Us
                      </Button>
           </div>

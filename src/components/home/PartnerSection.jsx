@@ -42,7 +42,7 @@ export default function PartnerSection() {
               Work alongside experts and organizations to advance secure, future-ready systems through collaboration and shared innovation.
             </p>
 
-             <Button href="/services" variant="secondary" className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8">
+             <Button href="/contact-us" variant="secondary" className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8">
                                   Contact Us
                                 </Button>
                      

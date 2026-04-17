@@ -58,7 +58,7 @@ export default function ContactPage() {
                 variant="secondary"
                 className="!bg-[#1C5172] text-[12px] uppercase tracking-widest px-8"
               >
-                Contact Us
+                Explore Services
               </Button>
             </div>
           </div>
